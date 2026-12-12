@@ -46,7 +46,7 @@
     ),
     radial-gradient(
       520px circle at var(--cursor-x) var(--cursor-y),
-      rgba(30, 77, 64, 0.11),
+      rgba(149, 194, 174, 0.22),
       rgba(217, 138, 108, 0.06) 45%,
       transparent 75%
     );

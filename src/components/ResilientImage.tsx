@@ -23,9 +23,9 @@ export function ResilientImage({
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#1E4D40]/12 via-[#F2EFE9] to-[#D98A6C]/15 p-6 text-center ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#95C2AE]/25 via-[#F2EFE9] to-[#D98A6C]/15 p-6 text-center ${className}`}
       >
-        <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#1E4D40]/10 text-[#1E4D40]">
+        <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#95C2AE]/25 text-[#4B7A67]">
           <Trees className="h-6 w-6" aria-hidden="true" />
         </div>
         <p className="font-display text-sm font-semibold text-[#1B3B48]">

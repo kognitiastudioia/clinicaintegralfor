@@ -35,15 +35,15 @@ export function LegalNoticeModal({
       onClick={onClose}
     >
       <div
-        className="relative max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#1E4D40]/15 bg-[#FAF9F6] shadow-2xl"
+        className="relative max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#79A994]/30 bg-[#FAF9F6] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#1E4D40]/12 bg-[#FAF9F6]/95 px-6 py-4 backdrop-blur-md">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#79A994]/25 bg-[#FAF9F6]/95 px-6 py-4 backdrop-blur-md">
           <div className="flex items-center gap-2.5">
             {activeTab === 'privacidad' ? (
-              <ShieldCheck className="h-5 w-5 text-[#1E4D40]" aria-hidden="true" />
+              <ShieldCheck className="h-5 w-5 text-[#4B7A67]" aria-hidden="true" />
             ) : (
-              <FileText className="h-5 w-5 text-[#1E4D40]" aria-hidden="true" />
+              <FileText className="h-5 w-5 text-[#4B7A67]" aria-hidden="true" />
             )}
             <h3 id="legal-modal-title" className="font-display text-lg font-semibold text-[#1B3B48]">
               {activeTab === 'privacidad'
@@ -55,20 +55,20 @@ export function LegalNoticeModal({
             type="button"
             onClick={onClose}
             aria-label="Cerrar información legal"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48] transition-colors hover:bg-[#1E4D40]/10"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#79A994]/30 text-[#1B3B48] transition-colors hover:bg-[#95C2AE]/20"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
 
-        <div className="border-b border-[#1E4D40]/10 bg-[#F2EFE9]/70 px-6 py-2.5">
-          <div className="inline-flex rounded-lg border border-[#1E4D40]/12 bg-white p-1">
+        <div className="border-b border-[#79A994]/20 bg-[#F2EFE9]/70 px-6 py-2.5">
+          <div className="inline-flex rounded-lg border border-[#79A994]/25 bg-white p-1">
             <button
               type="button"
               onClick={() => onChangeTab('privacidad')}
-              className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
+              className={`rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
                 activeTab === 'privacidad'
-                  ? 'bg-[#1E4D40] text-white'
+                  ? 'bg-[#95C2AE] text-[#1B3B48]'
                   : 'text-[#1B3B48]/80 hover:text-[#1B3B48]'
               }`}
             >
@@ -77,9 +77,9 @@ export function LegalNoticeModal({
             <button
               type="button"
               onClick={() => onChangeTab('condiciones')}
-              className={`rounded-md px-3 py-1.5 text-xs font-medium transition-colors ${
+              className={`rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
                 activeTab === 'condiciones'
-                  ? 'bg-[#1E4D40] text-white'
+                  ? 'bg-[#95C2AE] text-[#1B3B48]'
                   : 'text-[#1B3B48]/80 hover:text-[#1B3B48]'
               }`}
             >
@@ -118,7 +118,7 @@ export function LegalNoticeModal({
                   Puedes solicitar en cualquier momento la revisión, actualización o eliminación de tus datos comunicándote al{' '}
                   <a
                     href={CLINIC_CONTACT.phoneHref}
-                    className="font-medium text-[#1E4D40] underline underline-offset-2 tabular-nums"
+                    className="font-medium text-[#4B7A67] underline underline-offset-2 tabular-nums"
                   >
                     {CLINIC_CONTACT.phoneDisplay}
                   </a>{' '}
@@ -127,7 +127,7 @@ export function LegalNoticeModal({
                     href={CLINIC_CONTACT.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-[#1E4D40] underline underline-offset-2"
+                    className="font-medium text-[#4B7A67] underline underline-offset-2"
                   >
                     WhatsApp
                   </a>
@@ -164,7 +164,7 @@ export function LegalNoticeModal({
                   Clínica Integral Fortaleza · Atención de consultas en Chile · Teléfono:{' '}
                   <a
                     href={CLINIC_CONTACT.phoneHref}
-                    className="font-medium text-[#1E4D40] underline underline-offset-2 tabular-nums"
+                    className="font-medium text-[#4B7A67] underline underline-offset-2 tabular-nums"
                   >
                     {CLINIC_CONTACT.phoneDisplay}
                   </a>{' '}
@@ -173,7 +173,7 @@ export function LegalNoticeModal({
                     href={CLINIC_CONTACT.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-[#1E4D40] underline underline-offset-2"
+                    className="font-medium text-[#4B7A67] underline underline-offset-2"
                   >
                     WhatsApp directo
                   </a>

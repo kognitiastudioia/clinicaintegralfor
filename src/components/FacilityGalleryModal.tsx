@@ -74,7 +74,7 @@ export function FacilityGalleryModal({
       {/* Barra superior a pantalla completa */}
       <header className="flex shrink-0 items-center justify-between gap-4 border-b border-white/10 bg-[#0D1E26]/95 px-4 py-3 backdrop-blur-md sm:px-8 sm:py-4">
         <div className="min-w-0">
-          <p className="truncate text-xs font-medium text-[#7FC4AE]">
+          <p className="truncate text-xs font-medium text-[#A3D6BF]">
             {currentPhoto.category} <span aria-hidden="true">·</span>{' '}
             <span className="tabular-nums">
               Fotografía {activeIndex + 1} de {photos.length}
@@ -113,7 +113,7 @@ export function FacilityGalleryModal({
               onClose();
               onRequestOrientation();
             }}
-            className="hidden rounded-lg bg-[#1E4D40] px-4 py-2 text-sm font-medium text-white whitespace-nowrap transition-colors hover:bg-[#276353] md:inline-flex"
+            className="hidden rounded-lg bg-[#95C2AE] px-4 py-2 text-sm font-semibold text-[#1B3B48] whitespace-nowrap transition-colors hover:bg-[#82B29C] md:inline-flex"
           >
             Solicitar orientación confidencial
           </button>
@@ -145,7 +145,7 @@ export function FacilityGalleryModal({
               type="button"
               onClick={handlePrev}
               aria-label="Fotografía anterior"
-              className="absolute top-1/2 left-3 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#0D1E26]/85 text-[#FAF9F6] shadow-lg backdrop-blur-sm transition-colors hover:bg-[#1E4D40] sm:left-6 sm:h-12 sm:w-12"
+              className="absolute top-1/2 left-3 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#0D1E26]/85 text-[#FAF9F6] shadow-lg backdrop-blur-sm transition-colors hover:bg-[#95C2AE] hover:text-[#1B3B48] sm:left-6 sm:h-12 sm:w-12"
             >
               <ChevronLeft className="h-6 w-6" aria-hidden="true" />
             </button>
@@ -154,7 +154,7 @@ export function FacilityGalleryModal({
               type="button"
               onClick={handleNext}
               aria-label="Siguiente fotografía"
-              className="absolute top-1/2 right-3 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#0D1E26]/85 text-[#FAF9F6] shadow-lg backdrop-blur-sm transition-colors hover:bg-[#1E4D40] sm:right-6 sm:h-12 sm:w-12"
+              className="absolute top-1/2 right-3 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#0D1E26]/85 text-[#FAF9F6] shadow-lg backdrop-blur-sm transition-colors hover:bg-[#95C2AE] hover:text-[#1B3B48] sm:right-6 sm:h-12 sm:w-12"
             >
               <ChevronRight className="h-6 w-6" aria-hidden="true" />
             </button>
@@ -183,7 +183,7 @@ export function FacilityGalleryModal({
                       aria-label={`Ver ${photo.title}`}
                       className={`group relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border transition-all sm:h-16 sm:w-24 ${
                         isSelected
-                          ? 'border-[#7FC4AE] ring-2 ring-[#7FC4AE]/40'
+                          ? 'border-[#A3D6BF] ring-2 ring-[#A3D6BF]/40'
                           : 'border-white/15 opacity-65 hover:opacity-100'
                       }`}
                     >
@@ -206,7 +206,7 @@ export function FacilityGalleryModal({
                   onClose();
                   onRequestOrientation();
                 }}
-                className="w-full rounded-lg bg-[#1E4D40] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#276353]"
+                className="w-full rounded-lg bg-[#95C2AE] px-4 py-2.5 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C]"
               >
                 Solicitar orientación confidencial
               </button>
@@ -228,7 +228,7 @@ export function FacilityGalleryModal({
                   }}
                   className={`group overflow-hidden rounded-xl border bg-[#0D1E26] text-left transition-all ${
                     isSelected
-                      ? 'border-[#7FC4AE] ring-2 ring-[#7FC4AE]/30'
+                      ? 'border-[#A3D6BF] ring-2 ring-[#A3D6BF]/30'
                       : 'border-white/12 hover:border-white/35'
                   }`}
                 >
@@ -241,7 +241,7 @@ export function FacilityGalleryModal({
                     />
                   </div>
                   <div className="p-4">
-                    <p className="text-xs font-medium text-[#7FC4AE]">{photo.category}</p>
+                    <p className="text-xs font-medium text-[#A3D6BF]">{photo.category}</p>
                     <h4 className="mt-1 font-display text-base font-semibold text-[#FAF9F6]">
                       {photo.title}
                     </h4>

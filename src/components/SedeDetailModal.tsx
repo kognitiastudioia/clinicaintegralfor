@@ -40,12 +40,12 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
       onClick={onClose}
     >
       <div
-        className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-[#1E4D40]/15 bg-[#FAF9F6] shadow-2xl"
+        className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl border border-[#79A994]/30 bg-[#FAF9F6] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#1E4D40]/10 bg-[#FAF9F6]/95 px-6 py-4 backdrop-blur-md">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#79A994]/20 bg-[#FAF9F6]/95 px-6 py-4 backdrop-blur-md">
           <div>
-            <p className="flex items-center gap-1.5 text-xs font-medium text-[#1E4D40]">
+            <p className="flex items-center gap-1.5 text-xs font-medium text-[#4B7A67]">
               <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{sede.locationLabel}</span>
             </p>
@@ -57,7 +57,7 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
             type="button"
             onClick={onClose}
             aria-label="Cerrar detalles de la sede"
-            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48] transition-colors hover:bg-[#1E4D40]/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E4D40]"
+            className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#79A994]/30 text-[#1B3B48] transition-colors hover:bg-[#95C2AE]/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4B7A67]"
           >
             <X className="h-5 w-5" />
           </button>
@@ -101,7 +101,7 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
           </div>
 
           {activeTab === 'exterior' && (
-            <div className="overflow-hidden rounded-xl border border-[#1E4D40]/12 bg-white">
+            <div className="overflow-hidden rounded-xl border border-[#79A994]/12 bg-white">
               <div className="aspect-[16/9] w-full overflow-hidden">
                 <ResilientImage
                   src={sede.imageUrl}
@@ -110,7 +110,7 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="grid grid-cols-3 divide-x divide-[#1E4D40]/10 border-t border-[#1E4D40]/10 bg-white px-4 py-3 text-center">
+              <div className="grid grid-cols-3 divide-x divide-[#79A994]/10 border-t border-[#79A994]/10 bg-white px-4 py-3 text-center">
                 <div>
                   <p className="text-[11px] text-[#1B3B48]/60">Superficie</p>
                   <p className="font-display text-xs font-semibold text-[#1B3B48] sm:text-sm">
@@ -125,7 +125,7 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
                 </div>
                 <div>
                   <p className="text-[11px] text-[#1B3B48]/60">Cupos disponibles</p>
-                  <p className="font-display text-xs font-semibold text-[#1E4D40] tabular-nums sm:text-sm">
+                  <p className="font-display text-xs font-semibold text-[#4B7A67] tabular-nums sm:text-sm">
                     {availableSlots} de {sede.totalCapacity}
                   </p>
                 </div>
@@ -134,22 +134,22 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
           )}
 
           {activeTab === 'plano' && (
-            <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
+            <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
               <div className="mb-3 flex items-center justify-between">
                 <p className="font-display text-sm font-semibold text-[#1B3B48]">
                   Zonificación arquitectónica · {sede.name}
                 </p>
-                <span className="text-xs text-[#1E4D40]">{sede.highlights.environment}</span>
+                <span className="text-xs text-[#4B7A67]">{sede.highlights.environment}</span>
               </div>
               <svg
                 viewBox="0 0 640 280"
-                className="w-full rounded-lg border border-[#1E4D40]/10 bg-[#FAF9F6]"
+                className="w-full rounded-lg border border-[#79A994]/10 bg-[#FAF9F6]"
                 role="img"
                 aria-label={`Esquema de distribución de áreas verdes, descanso y atención en ${sede.name}`}
               >
-                <rect x="16" y="16" width="608" height="248" rx="12" fill="#F2EFE9" stroke="#1E4D40" strokeOpacity="0.2" />
-                <rect x="32" y="32" width="180" height="216" rx="8" fill="#1E4D40" fillOpacity="0.1" stroke="#1E4D40" strokeOpacity="0.35" />
-                <text x="122" y="128" textAnchor="middle" fill="#1E4D40" fontSize="13" fontWeight="600">
+                <rect x="16" y="16" width="608" height="248" rx="12" fill="#F2EFE9" stroke="#79A994" strokeOpacity="0.35" />
+                <rect x="32" y="32" width="180" height="216" rx="8" fill="#95C2AE" fillOpacity="0.22" stroke="#79A994" strokeOpacity="0.45" />
+                <text x="122" y="128" textAnchor="middle" fill="#4B7A67" fontSize="13" fontWeight="600">
                   Jardines y Senderos
                 </text>
                 <text x="122" y="148" textAnchor="middle" fill="#1B3B48" fillOpacity="0.7" fontSize="11">
@@ -184,8 +184,8 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
           )}
 
           {activeTab === 'rutina' && (
-            <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
-              <div className="mb-3 flex items-center gap-2 text-[#1E4D40]">
+            <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
+              <div className="mb-3 flex items-center gap-2 text-[#4B7A67]">
                 <Trees className="h-4 w-4" aria-hidden="true" />
                 <p className="font-display text-sm font-semibold text-[#1B3B48]">
                   Ritmo diario en {sede.name}
@@ -193,19 +193,19 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
               </div>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
                 <div className="rounded-lg bg-[#FAF9F6] p-3.5">
-                  <p className="text-xs font-semibold text-[#1E4D40]">Mañana</p>
+                  <p className="text-xs font-semibold text-[#4B7A67]">Mañana</p>
                   <p className="mt-1 text-xs leading-relaxed text-[#1B3B48]/80">
                     Desayuno tranquilo, caminata por áreas verdes y espacios de orientación profesional.
                   </p>
                 </div>
                 <div className="rounded-lg bg-[#FAF9F6] p-3.5">
-                  <p className="text-xs font-semibold text-[#1E4D40]">Tarde</p>
+                  <p className="text-xs font-semibold text-[#4B7A67]">Tarde</p>
                   <p className="mt-1 text-xs leading-relaxed text-[#1B3B48]/80">
                     Talleres de bienestar integral, descanso en terrazas y entrevistas familiares programadas.
                   </p>
                 </div>
                 <div className="rounded-lg bg-[#FAF9F6] p-3.5">
-                  <p className="text-xs font-semibold text-[#1E4D40]">Noche</p>
+                  <p className="text-xs font-semibold text-[#4B7A67]">Noche</p>
                   <p className="mt-1 text-xs leading-relaxed text-[#1B3B48]/80">
                     Cena equilibrada, lectura en ambientes silenciosos y descanso nocturno protegido.
                   </p>
@@ -217,36 +217,36 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
           <p className="mt-5 text-sm leading-relaxed text-[#1B3B48]/85">{sede.fullDescription}</p>
 
           <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-3">
-            <div className="rounded-xl border border-[#1E4D40]/10 bg-white p-4">
+            <div className="rounded-xl border border-[#79A994]/10 bg-white p-4">
               <h4 className="font-display text-sm font-semibold text-[#1B3B48]">Áreas verdes</h4>
               <ul className="mt-3 space-y-2">
                 {sede.greenAreas.map((item) => (
                   <li key={item} className="flex items-start gap-2 text-xs leading-relaxed text-[#1B3B48]/80">
-                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#1E4D40]/10 bg-white p-4">
+            <div className="rounded-xl border border-[#79A994]/10 bg-white p-4">
               <h4 className="font-display text-sm font-semibold text-[#1B3B48]">Zonas de descanso</h4>
               <ul className="mt-3 space-y-2">
                 {sede.restZones.map((item) => (
                   <li key={item} className="flex items-start gap-2 text-xs leading-relaxed text-[#1B3B48]/80">
-                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-xl border border-[#1E4D40]/10 bg-white p-4">
+            <div className="rounded-xl border border-[#79A994]/10 bg-white p-4">
               <h4 className="font-display text-sm font-semibold text-[#1B3B48]">Convivencia cotidiana</h4>
               <ul className="mt-3 space-y-2">
                 {sede.dailyCoexistence.map((item) => (
                   <li key={item} className="flex items-start gap-2 text-xs leading-relaxed text-[#1B3B48]/80">
-                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -254,14 +254,14 @@ export function SedeDetailModal({ sede, onClose, onRequestOrientation }: SedeDet
             </div>
           </div>
 
-          <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-[#1E4D40]/10 pt-5 sm:flex-row">
+          <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-[#79A994]/10 pt-5 sm:flex-row">
             <p className="text-xs text-[#1B3B48]/70">
               Orientación confidencial para coordinar visita o evaluación inicial en {sede.name}.
             </p>
             <button
               type="button"
               onClick={() => onRequestOrientation(sede)}
-              className="w-full shrink-0 rounded-lg bg-[#1E4D40] px-5 py-2.5 text-sm font-medium text-white whitespace-nowrap transition-colors hover:bg-[#163B31] sm:w-auto"
+              className="w-full shrink-0 rounded-lg bg-[#95C2AE] px-5 py-2.5 text-sm font-semibold text-[#1B3B48] whitespace-nowrap transition-colors hover:bg-[#82B29C] sm:w-auto"
             >
               Solicitar orientación sobre esta sede
             </button>

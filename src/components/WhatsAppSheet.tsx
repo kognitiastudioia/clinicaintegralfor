@@ -45,12 +45,12 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md rounded-2xl border border-[#1E4D40]/15 bg-[#FAF9F6] p-6 shadow-2xl"
+        className="w-full max-w-md rounded-2xl border border-[#79A994]/30 bg-[#FAF9F6] p-6 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="flex items-center gap-1.5 text-xs font-medium text-[#15803D]">
+            <p className="flex items-center gap-1.5 text-xs font-medium text-[#3A7D5C]">
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Canal confidencial de orientación</span>
             </p>
@@ -62,7 +62,7 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
             type="button"
             onClick={onClose}
             aria-label="Cerrar ventana de WhatsApp"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48] hover:bg-[#1E4D40]/8"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#79A994]/30 text-[#1B3B48] hover:bg-[#95C2AE]/20"
           >
             <X className="h-4 w-4" />
           </button>
@@ -80,8 +80,8 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
               onClick={() => setSelectedTopic(topic)}
               className={`w-full rounded-lg border px-3.5 py-2.5 text-left text-xs font-medium transition-colors ${
                 selectedTopic === topic
-                  ? 'border-[#15803D] bg-[#15803D]/8 text-[#1B3B48]'
-                  : 'border-[#1E4D40]/12 bg-white text-[#1B3B48]/80 hover:border-[#1E4D40]/30'
+                  ? 'border-[#3A7D5C] bg-[#95C2AE]/25 text-[#1B3B48]'
+                  : 'border-[#79A994]/25 bg-white text-[#1B3B48]/80 hover:border-[#79A994]/50'
               }`}
             >
               {topic}
@@ -99,7 +99,7 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
             value={extraNote}
             onChange={(e) => setExtraNote(e.target.value)}
             placeholder="Ej. Consulta desde Valdivia, disponibilidad para esta semana..."
-            className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-xs text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#1E4D40] focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-white px-3 py-2 text-xs text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#4B7A67] focus:outline-none"
           />
         </div>
 
@@ -108,7 +108,7 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#15803D] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#166534]"
+            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#3A7D5C] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#2F684C]"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             <span>Abrir WhatsApp ({CLINIC_CONTACT.whatsappDisplay})</span>
@@ -117,9 +117,9 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
           <div className="grid grid-cols-2 gap-2">
             <a
               href={CLINIC_CONTACT.phoneHref}
-              className="flex items-center justify-center gap-1.5 rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48] transition-colors hover:bg-[#F2EFE9]"
+              className="flex items-center justify-center gap-1.5 rounded-lg border border-[#79A994]/35 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48] transition-colors hover:bg-[#F2EFE9]"
             >
-              <Phone className="h-3.5 w-3.5 text-[#1E4D40]" aria-hidden="true" />
+              <Phone className="h-3.5 w-3.5 text-[#4B7A67]" aria-hidden="true" />
               <span>Llamar ahora</span>
             </a>
             <button
@@ -128,7 +128,7 @@ export function WhatsAppSheet({ isOpen, onClose, onGoToForm }: WhatsAppSheetProp
                 onClose();
                 onGoToForm();
               }}
-              className="rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48] transition-colors hover:bg-[#F2EFE9]"
+              className="rounded-lg border border-[#79A994]/35 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48] transition-colors hover:bg-[#F2EFE9]"
             >
               Prefiero formulario web
             </button>

@@ -30,12 +30,12 @@ export function SpecialistsTab({
     <main className="bg-[#FAF9F6] pb-16 pt-8 lg:pb-24 lg:pt-12">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
         {/* Top Breadcrumb & Intro */}
-        <div className="mb-8 flex flex-col justify-between gap-6 border-b border-[#1E4D40]/12 pb-8 lg:flex-row lg:items-end">
+        <div className="mb-8 flex flex-col justify-between gap-6 border-b border-[#79A994]/25 pb-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <button
               type="button"
               onClick={onBackHome}
-              className="mb-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#1E4D40] transition-colors hover:text-[#163B31]"
+              className="mb-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#4B7A67] transition-colors hover:text-[#3A6453]"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Volver al inicio</span>
@@ -43,7 +43,7 @@ export function SpecialistsTab({
 
             <div className="mb-2 flex items-center gap-3">
               <span className="h-px w-8 bg-[#D98A6C]" aria-hidden="true" />
-              <span className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+              <span className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                 Equipo multidisciplinario
               </span>
             </div>
@@ -62,7 +62,7 @@ export function SpecialistsTab({
 
           {/* Specialty Filter Tabs */}
           <div
-            className="inline-flex flex-wrap items-center gap-1 self-start rounded-lg border border-[#1E4D40]/12 bg-[#F2EFE9] p-1 lg:self-auto"
+            className="inline-flex flex-wrap items-center gap-1 self-start rounded-lg border border-[#79A994]/25 bg-[#F2EFE9] p-1 lg:self-auto"
             role="group"
             aria-label="Filtrar especialistas por área"
           >
@@ -73,9 +73,9 @@ export function SpecialistsTab({
                   key={category}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
-                  className={`rounded-md px-3 py-2 text-xs font-medium whitespace-nowrap transition-colors ${
+                  className={`rounded-md px-3 py-2 text-xs font-semibold whitespace-nowrap transition-colors ${
                     isActive
-                      ? 'bg-[#1E4D40] text-white'
+                      ? 'bg-[#95C2AE] text-[#1B3B48]'
                       : 'text-[#1B3B48]/80 hover:text-[#1B3B48]'
                   }`}
                 >
@@ -91,7 +91,7 @@ export function SpecialistsTab({
           {filteredSpecialists.map((specialist) => (
             <article
               key={specialist.id}
-              className="flex flex-col overflow-hidden rounded-xl border border-[#1E4D40]/12 bg-white transition-colors hover:border-[#1E4D40]/30"
+              className="flex flex-col overflow-hidden rounded-xl border border-[#79A994]/25 bg-white transition-colors hover:border-[#79A994]/50"
             >
               <div className="aspect-square w-full overflow-hidden bg-[#F2EFE9]">
                 <ResilientImage
@@ -103,7 +103,7 @@ export function SpecialistsTab({
               </div>
 
               <div className="flex flex-1 flex-col p-6">
-                <p className="text-xs font-medium text-[#1E4D40]">
+                <p className="text-xs font-medium text-[#4B7A67]">
                   {specialist.category} <span aria-hidden="true">·</span>{' '}
                   <span className="tabular-nums">{specialist.experienceYears} años de experiencia</span>
                 </p>
@@ -115,14 +115,14 @@ export function SpecialistsTab({
 
                 <p className="mt-3 text-sm leading-relaxed text-[#1B3B48]/80">{specialist.bio}</p>
 
-                <ul className="mt-4 flex-1 space-y-1.5 border-t border-[#1E4D40]/10 pt-4">
+                <ul className="mt-4 flex-1 space-y-1.5 border-t border-[#79A994]/20 pt-4">
                   {specialist.focusAreas.map((area) => (
                     <li
                       key={area}
                       className="flex items-start gap-2 text-xs leading-relaxed text-[#1B3B48]/80"
                     >
                       <Check
-                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#1E4D40]"
+                        className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#4B7A67]"
                         aria-hidden="true"
                       />
                       <span>{area}</span>
@@ -130,14 +130,14 @@ export function SpecialistsTab({
                   ))}
                 </ul>
 
-                <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#1E4D40]/10 pt-4">
+                <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#79A994]/20 pt-4">
                   <span className="text-[11px] font-medium text-[#1B3B48]/65">
                     {specialist.modality}
                   </span>
                   <button
                     type="button"
                     onClick={() => onRequestOrientation(specialist)}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#F2EFE9] px-3.5 py-2 text-xs font-semibold text-[#1E4D40] transition-colors hover:bg-[#1E4D40] hover:text-white whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#95C2AE]/30 px-3.5 py-2 text-xs font-semibold text-[#1B3B48] transition-colors hover:bg-[#95C2AE] whitespace-nowrap"
                   >
                     <span>Consultar</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -149,7 +149,7 @@ export function SpecialistsTab({
         </div>
 
         {/* Bottom Consultation Callout */}
-        <section className="mt-12 rounded-2xl border border-[#1E4D40]/12 bg-[#F2EFE9] p-6 sm:p-8">
+        <section className="mt-12 rounded-2xl border border-[#79A994]/25 bg-[#F2EFE9] p-6 sm:p-8">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
             <div className="max-w-2xl">
               <h2 className="font-display text-xl font-semibold text-[#1B3B48] sm:text-2xl">
@@ -164,7 +164,7 @@ export function SpecialistsTab({
                 href={CLINIC_CONTACT.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#15803D] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#166534] whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#3A7D5C] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2F684C] whitespace-nowrap"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 <span>Hablar por WhatsApp</span>
@@ -172,7 +172,7 @@ export function SpecialistsTab({
               <button
                 type="button"
                 onClick={() => onRequestOrientation()}
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#1E4D40] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#163B31] whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#95C2AE] px-5 py-3 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C] whitespace-nowrap"
               >
                 <span>Solicitar orientación</span>
               </button>

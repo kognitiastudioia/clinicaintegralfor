@@ -204,13 +204,13 @@ export function CrmDashboard({
   return (
     <div className="min-h-screen bg-[#F4F3EF] text-[#1B3B48]">
       {/* CRM Top Workspace Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#1E4D40]/12 bg-white">
+      <header className="sticky top-0 z-30 border-b border-[#79A994]/12 bg-white">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={onBackToPublic}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3 py-1.5 text-xs font-semibold text-[#1B3B48] transition-colors hover:bg-[#F2EFE9] whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#79A994]/20 bg-[#FAF9F6] px-3 py-1.5 text-xs font-semibold text-[#1B3B48] transition-colors hover:bg-[#F2EFE9] whitespace-nowrap"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Volver al sitio público</span>
@@ -230,7 +230,7 @@ export function CrmDashboard({
               type="button"
               onClick={onResetDemoData}
               title="Restablecer datos iniciales de demostración"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#1E4D40]/15 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48]/80 transition-colors hover:bg-[#FAF9F6] whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#79A994]/15 bg-white px-3 py-2 text-xs font-medium text-[#1B3B48]/80 transition-colors hover:bg-[#FAF9F6] whitespace-nowrap"
             >
               <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
               <span className="hidden md:inline">Restablecer demo</span>
@@ -238,7 +238,7 @@ export function CrmDashboard({
             <button
               type="button"
               onClick={() => setShowNewModal(true)}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E4D40] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#163B31] whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#95C2AE] px-4 py-2 text-xs font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C] whitespace-nowrap"
             >
               <Plus className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Nueva consulta</span>
@@ -250,15 +250,15 @@ export function CrmDashboard({
       <main className="mx-auto max-w-[1440px] px-4 py-6 sm:px-6">
         {/* Top KPI Strip */}
         <section aria-label="Indicadores operativos" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
+          <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
             <p className="text-xs font-medium text-[#1B3B48]/65">Consultas nuevas hoy</p>
             <p className="mt-2 font-display text-2xl font-semibold text-[#1B3B48] tabular-nums">
               {kpis.newTodayCount}
             </p>
-            <p className="mt-1 text-[11px] text-[#1E4D40]">Sincronizadas desde web y WhatsApp</p>
+            <p className="mt-1 text-[11px] text-[#4B7A67]">Sincronizadas desde web y WhatsApp</p>
           </div>
 
-          <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
+          <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
             <p className="text-xs font-medium text-[#1B3B48]/65">Evaluaciones agendadas</p>
             <p className="mt-2 font-display text-2xl font-semibold text-[#1B3B48] tabular-nums">
               {kpis.scheduledEvaluations}
@@ -266,15 +266,15 @@ export function CrmDashboard({
             <p className="mt-1 text-[11px] text-[#1B3B48]/65">Entrevistas y revisión clínica</p>
           </div>
 
-          <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
+          <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
             <p className="text-xs font-medium text-[#1B3B48]/65">Cupos residenciales disponibles</p>
-            <p className="mt-2 font-display text-2xl font-semibold text-[#1E4D40] tabular-nums">
+            <p className="mt-2 font-display text-2xl font-semibold text-[#4B7A67] tabular-nums">
               {kpis.availableSlots}
             </p>
             <p className="mt-1 text-[11px] text-[#1B3B48]/65">Distribuidos en 5 sedes activas</p>
           </div>
 
-          <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-5">
+          <div className="rounded-xl border border-[#79A994]/12 bg-white p-5">
             <p className="text-xs font-medium text-[#1B3B48]/65">Ingresos del mes</p>
             <p className="mt-2 font-display text-2xl font-semibold text-[#1B3B48] tabular-nums">
               {kpis.activeResidentsCount}
@@ -284,7 +284,7 @@ export function CrmDashboard({
         </section>
 
         {/* Search & Filter Toolbar */}
-        <section className="mt-6 flex flex-col justify-between gap-3 rounded-xl border border-[#1E4D40]/12 bg-white p-4 sm:flex-row sm:items-center">
+        <section className="mt-6 flex flex-col justify-between gap-3 rounded-xl border border-[#79A994]/12 bg-white p-4 sm:flex-row sm:items-center">
           <div className="relative flex-1 sm:max-w-sm">
             <Search
               className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[#1B3B48]/45"
@@ -296,7 +296,7 @@ export function CrmDashboard({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Buscar por nombre, código, comuna o teléfono..."
               aria-label="Buscar postulantes"
-              className="w-full rounded-lg border border-[#1E4D40]/18 bg-[#FAF9F6] py-2 pr-3 pl-9 text-xs text-[#1B3B48] placeholder:text-[#1B3B48]/45 focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+              className="w-full rounded-lg border border-[#79A994]/18 bg-[#FAF9F6] py-2 pr-3 pl-9 text-xs text-[#1B3B48] placeholder:text-[#1B3B48]/45 focus:border-[#4B7A67] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -308,7 +308,7 @@ export function CrmDashboard({
               id="crm-sede-filter"
               value={sedeFilter}
               onChange={(e) => setSedeFilter(e.target.value)}
-              className="rounded-lg border border-[#1E4D40]/18 bg-[#FAF9F6] px-3 py-2 text-xs font-medium text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+              className="rounded-lg border border-[#79A994]/18 bg-[#FAF9F6] px-3 py-2 text-xs font-medium text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
             >
               <option value="todas">Todas las sedes</option>
               {SEDES_DATA.map((s) => (
@@ -335,25 +335,25 @@ export function CrmDashboard({
                   onDrop={(e) => handleDrop(e, stage.id)}
                   className={`flex min-h-[520px] flex-col rounded-xl border p-3 transition-colors ${
                     isDropActive
-                      ? 'border-[#1E4D40] bg-[#1E4D40]/6'
-                      : 'border-[#1E4D40]/12 bg-[#FAF9F6]'
+                      ? 'border-[#4B7A67] bg-[#95C2AE]/20'
+                      : 'border-[#79A994]/12 bg-[#FAF9F6]'
                   }`}
                 >
-                  <div className="mb-3 flex items-start justify-between gap-2 border-b border-[#1E4D40]/10 pb-2.5">
+                  <div className="mb-3 flex items-start justify-between gap-2 border-b border-[#79A994]/10 pb-2.5">
                     <div>
                       <h2 className="font-display text-xs font-semibold text-[#1B3B48]">
                         {stage.title}
                       </h2>
                       <p className="mt-0.5 text-[11px] text-[#1B3B48]/60">{stage.description}</p>
                     </div>
-                    <span className="font-mono-tabular text-xs font-semibold text-[#1E4D40]">
+                    <span className="font-mono-tabular text-xs font-semibold text-[#4B7A67]">
                       {items.length}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col gap-3">
                     {items.length === 0 ? (
-                      <div className="flex flex-1 flex-col items-center justify-center rounded-lg border border-dashed border-[#1E4D40]/15 p-4 text-center">
+                      <div className="flex flex-1 flex-col items-center justify-center rounded-lg border border-dashed border-[#79A994]/15 p-4 text-center">
                         <p className="text-xs text-[#1B3B48]/55">Sin postulantes en esta etapa</p>
                       </div>
                     ) : (
@@ -375,13 +375,13 @@ export function CrmDashboard({
                               setSelectedApplicantId(applicant.id);
                             }
                           }}
-                          className={`group cursor-pointer rounded-lg border border-[#1E4D40]/14 bg-white p-3.5 text-left transition-colors hover:border-[#1E4D40]/40 ${
+                          className={`group cursor-pointer rounded-lg border border-[#79A994]/14 bg-white p-3.5 text-left transition-colors hover:border-[#79A994]/40 ${
                             draggedId === applicant.id ? 'opacity-50' : ''
                           }`}
                         >
                           {/* Unboxed clean metadata header */}
                           <div className="flex items-center justify-between gap-2 text-[11px] text-[#1B3B48]/60">
-                            <span className="font-mono-tabular font-medium text-[#1E4D40]">
+                            <span className="font-mono-tabular font-medium text-[#4B7A67]">
                               {applicant.code} · {applicant.source}
                             </span>
                             <GripVertical
@@ -400,17 +400,17 @@ export function CrmDashboard({
 
                           <div className="mt-2.5 space-y-1 text-[11px] text-[#1B3B48]/70">
                             <p className="flex items-center gap-1.5 tabular-nums">
-                              <Phone className="h-3 w-3 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                              <Phone className="h-3 w-3 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                               <span>{applicant.phone}</span>
                             </p>
                             <p className="flex items-center gap-1.5">
-                              <MapPin className="h-3 w-3 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                              <MapPin className="h-3 w-3 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                               <span>
                                 {sedeMap.get(applicant.recommendedSedeId) || 'Por definir'}
                               </span>
                             </p>
                             {applicant.interviewDate && (
-                              <p className="flex items-center gap-1.5 text-[#1E4D40] tabular-nums">
+                              <p className="flex items-center gap-1.5 text-[#4B7A67] tabular-nums">
                                 <Calendar className="h-3 w-3 shrink-0" aria-hidden="true" />
                                 <span>Entrevista: {formatShortDate(applicant.interviewDate)}</span>
                               </p>
@@ -419,7 +419,7 @@ export function CrmDashboard({
 
                           {/* Quick Stage Switcher */}
                           <div
-                            className="mt-3 border-t border-[#1E4D40]/10 pt-2.5"
+                            className="mt-3 border-t border-[#79A994]/10 pt-2.5"
                             onClick={(e) => e.stopPropagation()}
                           >
                             <label
@@ -434,7 +434,7 @@ export function CrmDashboard({
                               onChange={(e) =>
                                 handleStageChange(applicant, e.target.value as KanbanStage)
                               }
-                              className="w-full rounded-md border border-[#1E4D40]/15 bg-[#FAF9F6] px-2 py-1 text-[11px] font-medium text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                              className="w-full rounded-md border border-[#79A994]/15 bg-[#FAF9F6] px-2 py-1 text-[11px] font-medium text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                             >
                               {KANBAN_STAGES.map((st) => (
                                 <option key={st.id} value={st.id}>
@@ -464,12 +464,12 @@ export function CrmDashboard({
           onClick={() => setSelectedApplicantId(null)}
         >
           <div
-            className="flex h-full w-full max-w-lg flex-col overflow-y-auto border-l border-[#1E4D40]/15 bg-[#FAF9F6] shadow-2xl"
+            className="flex h-full w-full max-w-lg flex-col overflow-y-auto border-l border-[#79A994]/15 bg-[#FAF9F6] shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#1E4D40]/12 bg-white px-6 py-4">
+            <div className="sticky top-0 z-10 flex items-center justify-between border-b border-[#79A994]/12 bg-white px-6 py-4">
               <div>
-                <p className="font-mono-tabular text-xs font-medium text-[#1E4D40]">
+                <p className="font-mono-tabular text-xs font-medium text-[#4B7A67]">
                   {draft.code} · {draft.source} · {formatShortDate(draft.createdAt)}
                 </p>
                 <h2
@@ -483,14 +483,14 @@ export function CrmDashboard({
                 type="button"
                 onClick={() => setSelectedApplicantId(null)}
                 aria-label="Cerrar ficha del postulante"
-                className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48] hover:bg-[#F2EFE9]"
+                className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#79A994]/15 text-[#1B3B48] hover:bg-[#F2EFE9]"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
 
             <form onSubmit={handleSaveDrawer} className="flex flex-1 flex-col gap-5 p-6">
-              <div className="rounded-xl border border-[#1E4D40]/12 bg-white p-4">
+              <div className="rounded-xl border border-[#79A994]/12 bg-white p-4">
                 <p className="text-xs font-semibold text-[#1B3B48]">Antecedentes iniciales</p>
                 <div className="mt-2 space-y-1.5 text-xs text-[#1B3B48]/80">
                   <p>
@@ -520,7 +520,7 @@ export function CrmDashboard({
                   id="drawer-stage"
                   value={draft.stage}
                   onChange={(e) => setDraft({ ...draft, stage: e.target.value as KanbanStage })}
-                  className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3.5 py-2.5 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                  className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3.5 py-2.5 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                 >
                   {KANBAN_STAGES.map((st) => (
                     <option key={st.id} value={st.id}>
@@ -539,7 +539,7 @@ export function CrmDashboard({
                     id="drawer-sede"
                     value={draft.recommendedSedeId}
                     onChange={(e) => setDraft({ ...draft, recommendedSedeId: e.target.value })}
-                    className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   >
                     {SEDES_DATA.map((s) => (
                       <option key={s.id} value={s.id}>
@@ -561,7 +561,7 @@ export function CrmDashboard({
                     type="datetime-local"
                     value={draft.interviewDate}
                     onChange={(e) => setDraft({ ...draft, interviewDate: e.target.value })}
-                    className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   />
                 </div>
               </div>
@@ -580,7 +580,7 @@ export function CrmDashboard({
                     value={draft.familyContactName}
                     onChange={(e) => setDraft({ ...draft, familyContactName: e.target.value })}
                     placeholder="Nombre y vínculo"
-                    className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   />
                 </div>
 
@@ -597,7 +597,7 @@ export function CrmDashboard({
                     value={draft.familyContactPhone}
                     onChange={(e) => setDraft({ ...draft, familyContactPhone: e.target.value })}
                     placeholder="+56 9 ..."
-                    className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2.5 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   />
                 </div>
               </div>
@@ -612,24 +612,24 @@ export function CrmDashboard({
                   value={draft.notes}
                   onChange={(e) => setDraft({ ...draft, notes: e.target.value })}
                   placeholder="Registra observaciones de orientación inicial, acuerdos familiares y seguimiento..."
-                  className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3.5 py-2.5 text-sm leading-relaxed text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                  className="mt-1.5 w-full rounded-lg border border-[#79A994]/20 bg-white px-3.5 py-2.5 text-sm leading-relaxed text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                 />
               </div>
 
               {savedNotice && (
                 <div
                   role="status"
-                  className="flex items-center gap-2 rounded-lg border border-[#15803D]/25 bg-[#15803D]/10 px-3.5 py-2.5 text-xs font-medium text-[#15803D]"
+                  className="flex items-center gap-2 rounded-lg border border-[#79A994]/40 bg-[#95C2AE]/20 px-3.5 py-2.5 text-xs font-medium text-[#3A7D5C]"
                 >
                   <Check className="h-4 w-4" aria-hidden="true" />
                   <span>Ficha actualizada correctamente.</span>
                 </div>
               )}
 
-              <div className="mt-auto flex flex-col gap-3 border-t border-[#1E4D40]/12 pt-4">
+              <div className="mt-auto flex flex-col gap-3 border-t border-[#79A994]/12 pt-4">
                 <button
                   type="submit"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1E4D40] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#163B31]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#95C2AE] px-4 py-2.5 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C]"
                 >
                   <UserCheck className="h-4 w-4" aria-hidden="true" />
                   <span>Guardar cambios de ficha</span>
@@ -684,7 +684,7 @@ export function CrmDashboard({
           onClick={() => setShowNewModal(false)}
         >
           <div
-            className="w-full max-w-md rounded-2xl border border-[#1E4D40]/15 bg-[#FAF9F6] p-6 shadow-2xl"
+            className="w-full max-w-md rounded-2xl border border-[#79A994]/15 bg-[#FAF9F6] p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">
@@ -695,7 +695,7 @@ export function CrmDashboard({
                 type="button"
                 onClick={() => setShowNewModal(false)}
                 aria-label="Cerrar modal"
-                className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48]"
+                className="flex h-8 w-8 items-center justify-center rounded-lg border border-[#79A994]/15 text-[#1B3B48]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -712,7 +712,7 @@ export function CrmDashboard({
                   required
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                  className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                 />
               </div>
 
@@ -728,7 +728,7 @@ export function CrmDashboard({
                     value={newPhone}
                     onChange={(e) => setNewPhone(e.target.value)}
                     placeholder="+56 9 ..."
-                    className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -739,7 +739,7 @@ export function CrmDashboard({
                     id="manual-for"
                     value={newInquiryFor}
                     onChange={(e) => setNewInquiryFor(e.target.value as InquiryRelationship)}
-                    className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   >
                     <option value="Por un familiar">Por un familiar</option>
                     <option value="Por mí mismo/a">Por mí mismo/a</option>
@@ -759,7 +759,7 @@ export function CrmDashboard({
                     value={newRegion}
                     onChange={(e) => setNewRegion(e.target.value)}
                     placeholder="Ej. Las Condes, RM"
-                    className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   />
                 </div>
                 <div>
@@ -770,7 +770,7 @@ export function CrmDashboard({
                     id="manual-sede"
                     value={newSedeId}
                     onChange={(e) => setNewSedeId(e.target.value)}
-                    className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                    className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                   >
                     {SEDES_DATA.map((s) => (
                       <option key={s.id} value={s.id}>
@@ -790,7 +790,7 @@ export function CrmDashboard({
                   rows={2}
                   value={newNotes}
                   onChange={(e) => setNewNotes(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-[#1E4D40]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:outline-none"
+                  className="mt-1 w-full rounded-lg border border-[#79A994]/20 bg-white px-3 py-2 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:outline-none"
                 />
               </div>
 
@@ -798,13 +798,13 @@ export function CrmDashboard({
                 <button
                   type="button"
                   onClick={() => setShowNewModal(false)}
-                  className="rounded-lg border border-[#1E4D40]/15 bg-white px-4 py-2 text-xs font-medium text-[#1B3B48]"
+                  className="rounded-lg border border-[#79A994]/15 bg-white px-4 py-2 text-xs font-medium text-[#1B3B48]"
                 >
                   Cancelar
                 </button>
                 <button
                   type="submit"
-                  className="rounded-lg bg-[#1E4D40] px-4 py-2 text-xs font-semibold text-white hover:bg-[#163B31]"
+                  className="rounded-lg bg-[#95C2AE] px-4 py-2 text-xs font-semibold text-[#1B3B48] hover:bg-[#82B29C]"
                 >
                   Guardar en tablero
                 </button>

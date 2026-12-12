@@ -152,15 +152,15 @@ export function PublicLandingPage({
       <CursorGlow />
       {/* 1. Pinned Top Utility Bar + Header */}
       <div className="sticky top-0 z-30">
-        <div className="border-b border-[#1E4D40]/12 bg-[#1E4D40] text-[#FAF9F6]">
+        <div className="border-b border-[#79A994]/30 bg-[#95C2AE] text-[#1B3B48]">
           <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs sm:px-6 sm:py-2">
-            <p className="hidden font-medium text-[#FAF9F6]/95 md:block">
+            <p className="hidden font-medium text-[#1B3B48] md:block">
               Atención confidencial para personas y familias <span aria-hidden="true">•</span> Consultas de todo Chile
             </p>
             <div className="flex w-full flex-wrap items-center justify-between gap-2 sm:gap-4 md:w-auto md:justify-end">
               <a
                 href={CLINIC_CONTACT.phoneHref}
-                className="inline-flex items-center gap-1.5 font-medium text-[#FAF9F6] transition-opacity hover:opacity-85 whitespace-nowrap"
+                className="inline-flex items-center gap-1.5 font-semibold text-[#1B3B48] transition-opacity hover:opacity-80 whitespace-nowrap"
               >
                 <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                 <span className="tabular-nums">{CLINIC_CONTACT.phoneDisplay}</span>
@@ -170,7 +170,7 @@ export function PublicLandingPage({
                   href={CLINIC_CONTACT.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md bg-[#15803D] px-2.5 py-1 font-medium text-white transition-colors hover:bg-[#166534] whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-[#3A7D5C] px-2.5 py-1 font-medium text-white transition-colors hover:bg-[#2F684C] whitespace-nowrap"
                 >
                   <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>WhatsApp</span>
@@ -179,7 +179,7 @@ export function PublicLandingPage({
                   href="https://centrofortaleza-app.ai.studio/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md border border-white/25 bg-white/10 px-2.5 py-1 font-medium text-[#FAF9F6] transition-colors hover:bg-white/20 whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-[#1B3B48]/20 bg-white/55 px-2.5 py-1 font-medium text-[#1B3B48] transition-colors hover:bg-white/80 whitespace-nowrap"
                 >
                   <Lock className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Ingreso a la App interna</span>
@@ -190,7 +190,7 @@ export function PublicLandingPage({
         </div>
 
         {/* 3-Zone Header */}
-        <header className="border-b border-[#1E4D40]/10 bg-[#FAF9F6]/95 backdrop-blur-md">
+        <header className="border-b border-[#79A994]/25 bg-[#FAF9F6]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-8 px-4 py-3.5 sm:px-6">
           {/* Zone 1: Brand Wordmark */}
           <a
@@ -217,7 +217,7 @@ export function PublicLandingPage({
                 e.preventDefault();
                 scrollToSection('nosotros');
               }}
-              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#1E4D40] whitespace-nowrap shrink-0"
+              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#4B7A67] whitespace-nowrap shrink-0"
             >
               Nosotros
             </a>
@@ -227,7 +227,7 @@ export function PublicLandingPage({
                 e.preventDefault();
                 scrollToSection('espacios');
               }}
-              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#1E4D40] whitespace-nowrap shrink-0"
+              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#4B7A67] whitespace-nowrap shrink-0"
             >
               Espacios
             </a>
@@ -237,8 +237,8 @@ export function PublicLandingPage({
               aria-current={activeTab === 'especialistas' ? 'page' : undefined}
               className={`text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
                 activeTab === 'especialistas'
-                  ? 'text-[#1E4D40] underline decoration-[#1E4D40] decoration-2 underline-offset-8'
-                  : 'text-[#1B3B48]/80 hover:text-[#1E4D40]'
+                  ? 'text-[#4B7A67] underline decoration-[#95C2AE] decoration-2 underline-offset-8'
+                  : 'text-[#1B3B48]/80 hover:text-[#4B7A67]'
               }`}
             >
               Especialistas
@@ -249,7 +249,7 @@ export function PublicLandingPage({
                 e.preventDefault();
                 scrollToSection('proceso');
               }}
-              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#1E4D40] whitespace-nowrap shrink-0"
+              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#4B7A67] whitespace-nowrap shrink-0"
             >
               Proceso
             </a>
@@ -259,7 +259,7 @@ export function PublicLandingPage({
                 e.preventDefault();
                 scrollToSection('preguntas');
               }}
-              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#1E4D40] whitespace-nowrap shrink-0"
+              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#4B7A67] whitespace-nowrap shrink-0"
             >
               Preguntas Frecuentes
             </a>
@@ -269,7 +269,7 @@ export function PublicLandingPage({
                 e.preventDefault();
                 scrollToSection('contacto');
               }}
-              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#1E4D40] whitespace-nowrap shrink-0"
+              className="text-sm font-medium text-[#1B3B48]/80 transition-colors hover:text-[#4B7A67] whitespace-nowrap shrink-0"
             >
               Contacto
             </a>
@@ -280,7 +280,7 @@ export function PublicLandingPage({
             <button
               type="button"
               onClick={() => scrollToSection('contacto')}
-              className="hidden rounded-lg bg-[#1E4D40] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#163B31] whitespace-nowrap shrink-0 sm:inline-flex"
+              className="hidden rounded-lg bg-[#95C2AE] px-4 py-2 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C] whitespace-nowrap shrink-0 sm:inline-flex"
             >
               Solicitar orientación
             </button>
@@ -289,7 +289,7 @@ export function PublicLandingPage({
               onClick={() => setMobileMenuOpen((prev) => !prev)}
               aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
               aria-expanded={mobileMenuOpen}
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#1E4D40]/15 text-[#1B3B48] lg:hidden"
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#79A994]/30 text-[#1B3B48] lg:hidden"
             >
               {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -298,7 +298,7 @@ export function PublicLandingPage({
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="border-t border-[#1E4D40]/10 bg-[#FAF9F6] px-4 py-4 lg:hidden">
+          <div className="border-t border-[#79A994]/25 bg-[#FAF9F6] px-4 py-4 lg:hidden">
             <nav className="flex flex-col space-y-2" aria-label="Navegación móvil">
               <button
                 type="button"
@@ -319,7 +319,7 @@ export function PublicLandingPage({
                 onClick={openSpecialistsTab}
                 className={`rounded-lg px-3 py-2.5 text-left text-sm font-medium ${
                   activeTab === 'especialistas'
-                    ? 'bg-[#1E4D40]/10 text-[#1E4D40]'
+                    ? 'bg-[#95C2AE]/30 text-[#1B3B48]'
                     : 'text-[#1B3B48] hover:bg-[#F2EFE9]'
                 }`}
               >
@@ -349,7 +349,7 @@ export function PublicLandingPage({
               <button
                 type="button"
                 onClick={() => scrollToSection('contacto')}
-                className="mt-2 w-full rounded-lg bg-[#1E4D40] px-4 py-2.5 text-center text-sm font-medium text-white"
+                className="mt-2 w-full rounded-lg bg-[#95C2AE] px-4 py-2.5 text-center text-sm font-semibold text-[#1B3B48] hover:bg-[#82B29C]"
               >
                 Solicitar orientación
               </button>
@@ -357,9 +357,9 @@ export function PublicLandingPage({
                 href="https://centrofortaleza-app.ai.studio/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#1E4D40]/20 bg-white px-4 py-2.5 text-center text-sm font-medium text-[#1B3B48] hover:bg-[#F2EFE9]"
+                className="flex w-full items-center justify-center gap-2 rounded-lg border border-[#79A994]/35 bg-white px-4 py-2.5 text-center text-sm font-medium text-[#1B3B48] hover:bg-[#F2EFE9]"
               >
-                <Lock className="h-4 w-4 text-[#1E4D40]" aria-hidden="true" />
+                <Lock className="h-4 w-4 text-[#4B7A67]" aria-hidden="true" />
                 <span>Ingreso a la App interna</span>
               </a>
             </nav>
@@ -381,7 +381,7 @@ export function PublicLandingPage({
             <div className="md:col-span-7 lg:col-span-8">
               <div className="mb-4 flex items-center gap-3">
                 <span className="h-px w-8 bg-[#D98A6C]" aria-hidden="true" />
-                <span className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+                <span className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                   Programa residencial y ambulatorio
                 </span>
               </div>
@@ -402,7 +402,7 @@ export function PublicLandingPage({
                   href={CLINIC_CONTACT.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#15803D] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#166534] whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#3A7D5C] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#2F684C] whitespace-nowrap"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   <span>Hablar por WhatsApp ahora</span>
@@ -410,7 +410,7 @@ export function PublicLandingPage({
                 <button
                   type="button"
                   onClick={() => scrollToSection('espacios')}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#1E4D40]/30 bg-white px-6 py-3.5 text-sm font-semibold text-[#1E4D40] transition-colors hover:bg-[#1E4D40]/5 whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#79A994]/45 bg-white px-6 py-3.5 text-sm font-semibold text-[#4B7A67] transition-colors hover:bg-[#95C2AE]/20 whitespace-nowrap"
                 >
                   <span>Conocer nuestros espacios</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -430,9 +430,9 @@ export function PublicLandingPage({
           </div>
 
           {/* 3-Column Metrics / Proof Bar */}
-          <div className="mt-10 grid grid-cols-1 divide-y divide-[#1E4D40]/12 rounded-xl border border-[#1E4D40]/12 bg-white md:grid-cols-3 md:divide-x md:divide-y-0">
+          <div className="mt-10 grid grid-cols-1 divide-y divide-[#79A994]/25 rounded-xl border border-[#79A994]/25 bg-white md:grid-cols-3 md:divide-x md:divide-y-0">
             <div className="px-6 py-5">
-              <p className="font-display text-2xl font-semibold tracking-tight text-[#1E4D40] tabular-nums">
+              <p className="font-display text-2xl font-semibold tracking-tight text-[#4B7A67] tabular-nums">
                 +9 años
               </p>
               <p className="mt-1 text-sm text-[#1B3B48]/80">
@@ -440,7 +440,7 @@ export function PublicLandingPage({
               </p>
             </div>
             <div className="px-6 py-5">
-              <p className="font-display text-2xl font-semibold tracking-tight text-[#1E4D40] tabular-nums">
+              <p className="font-display text-2xl font-semibold tracking-tight text-[#4B7A67] tabular-nums">
                 +500
               </p>
               <p className="mt-1 text-sm text-[#1B3B48]/80">
@@ -448,7 +448,7 @@ export function PublicLandingPage({
               </p>
             </div>
             <div className="px-6 py-5">
-              <p className="font-display text-2xl font-semibold tracking-tight text-[#1E4D40]">
+              <p className="font-display text-2xl font-semibold tracking-tight text-[#4B7A67]">
                 Espacios
               </p>
               <p className="mt-1 text-sm text-[#1B3B48]/80">
@@ -459,10 +459,10 @@ export function PublicLandingPage({
         </section>
 
         {/* 3. Sección Nosotros (Misión, Visión y Valores) */}
-        <section id="nosotros" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#F2EFE9]/60 py-16 lg:py-20">
+        <section id="nosotros" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#F2EFE9]/60 py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="max-w-3xl">
-              <p className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">Nosotros</p>
+              <p className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">Nosotros</p>
               <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#1B3B48] text-balance sm:text-3xl">
                 Respaldo clínico con trato humano y cercano
               </h2>
@@ -472,7 +472,7 @@ export function PublicLandingPage({
             </div>
 
             <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
-              <article className="rounded-xl border border-[#1E4D40]/12 bg-white p-7">
+              <article className="rounded-xl border border-[#79A994]/25 bg-white p-7">
                 <p className="font-mono-tabular text-xs font-medium text-[#D98A6C]">01</p>
                 <h3 className="mt-2 font-display text-xl font-semibold text-[#1B3B48]">Misión</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#1B3B48]/80">
@@ -480,7 +480,7 @@ export function PublicLandingPage({
                 </p>
               </article>
 
-              <article className="rounded-xl border border-[#1E4D40]/12 bg-white p-7">
+              <article className="rounded-xl border border-[#79A994]/25 bg-white p-7">
                 <p className="font-mono-tabular text-xs font-medium text-[#D98A6C]">02</p>
                 <h3 className="mt-2 font-display text-xl font-semibold text-[#1B3B48]">Visión</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#1B3B48]/80">
@@ -488,7 +488,7 @@ export function PublicLandingPage({
                 </p>
               </article>
 
-              <article className="rounded-xl border border-[#1E4D40]/12 bg-white p-7">
+              <article className="rounded-xl border border-[#79A994]/25 bg-white p-7">
                 <p className="font-mono-tabular text-xs font-medium text-[#D98A6C]">03</p>
                 <h3 className="mt-2 font-display text-xl font-semibold text-[#1B3B48]">Valores</h3>
                 <p className="mt-3 text-sm leading-relaxed text-[#1B3B48]/80">
@@ -500,10 +500,10 @@ export function PublicLandingPage({
         </section>
 
         {/* 4. Sección Espacios Diseñados para Acompañar el Proceso */}
-        <section id="espacios" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#FAF9F6] py-16 lg:py-20">
+        <section id="espacios" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#FAF9F6] py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+              <p className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                 Nuestras instalaciones
               </p>
               <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#1B3B48] text-balance sm:text-3xl">
@@ -521,7 +521,7 @@ export function PublicLandingPage({
                   type="button"
                   onClick={() => setGalleryModalOpen(true)}
                   aria-label="Abrir galería completa de fotografías de las instalaciones"
-                  className="group relative block h-full w-full overflow-hidden rounded-2xl border border-[#1E4D40]/15 bg-[#F2EFE9] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E4D40]"
+                  className="group relative block h-full w-full overflow-hidden rounded-2xl border border-[#79A994]/30 bg-[#F2EFE9] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4B7A67]"
                 >
                   <div className="aspect-[16/10] h-full w-full overflow-hidden">
                     <ResilientImage
@@ -539,12 +539,12 @@ export function PublicLandingPage({
                       <p className="mt-1.5 text-xs leading-relaxed text-[#FAF9F6]/90 sm:text-sm">
                         {FACILITY_GALLERY[0].description}
                       </p>
-                      <p className="mt-2 text-[11px] font-medium text-[#7FC4AE]">
+                      <p className="mt-2 text-[11px] font-medium text-[#A3D6BF]">
                         Haz clic en la fotografía para desplegar la galería completa ({FACILITY_GALLERY.length} imágenes)
                       </p>
                     </div>
                     <span className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-lg bg-white/95 px-3.5 py-2 text-xs font-semibold text-[#1B3B48] shadow-sm transition-colors group-hover:bg-white whitespace-nowrap sm:self-end">
-                      <Images className="h-4 w-4 text-[#1E4D40]" aria-hidden="true" />
+                      <Images className="h-4 w-4 text-[#4B7A67]" aria-hidden="true" />
                       <span>Ver galería</span>
                     </span>
                   </div>
@@ -552,7 +552,7 @@ export function PublicLandingPage({
               </div>
 
               {/* Facility Overview Details */}
-              <div className="flex flex-col justify-between rounded-2xl border border-[#1E4D40]/12 bg-white p-6 sm:p-8 lg:col-span-5">
+              <div className="flex flex-col justify-between rounded-2xl border border-[#79A994]/25 bg-white p-6 sm:p-8 lg:col-span-5">
                 <div>
                   <h3 className="font-display text-xl font-semibold text-[#1B3B48]">
                     Recorrido por nuestras instalaciones
@@ -561,31 +561,31 @@ export function PublicLandingPage({
                     Cada ambiente de <strong>Clínica Integral Fortaleza</strong> fue pensado para ofrecer contención, descanso y privacidad tanto en acompañamiento residencial como en atención ambulatoria.
                   </p>
 
-                  <ul className="mt-5 space-y-3 border-t border-[#1E4D40]/10 pt-5">
+                  <ul className="mt-5 space-y-3 border-t border-[#79A994]/20 pt-5">
                     <li className="flex items-start gap-2.5 text-sm text-[#1B3B48]/85">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                       <span>Extensos prados, palmeras, arboleda y piscina exterior</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-sm text-[#1B3B48]/85">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                       <span>Porches techados, terrazas y tinaja de madera al aire libre</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-sm text-[#1B3B48]/85">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                       <span>Salones luminosos revestidos en madera con salida al jardín</span>
                     </li>
                     <li className="flex items-start gap-2.5 text-sm text-[#1B3B48]/85">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                       <span>Acceso y estacionamiento privado en entorno reservado</span>
                     </li>
                   </ul>
                 </div>
 
-                <div className="mt-6 border-t border-[#1E4D40]/10 pt-5">
+                <div className="mt-6 border-t border-[#79A994]/20 pt-5">
                   <button
                     type="button"
                     onClick={() => setGalleryModalOpen(true)}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#1E4D40] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#163B31]"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#95C2AE] px-5 py-3 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C]"
                   >
                     <Images className="h-4 w-4" aria-hidden="true" />
                     <span>Ver galería completa ({FACILITY_GALLERY.length} fotos)</span>
@@ -597,11 +597,11 @@ export function PublicLandingPage({
         </section>
 
         {/* Sección Nuestros Especialistas en Inicio */}
-        <section id="especialistas" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#F2EFE9]/60 py-16 lg:py-20">
+        <section id="especialistas" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#F2EFE9]/60 py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div className="max-w-2xl">
-                <p className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+                <p className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                   Equipo multidisciplinario
                 </p>
                 <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#1B3B48] text-balance sm:text-3xl">
@@ -615,7 +615,7 @@ export function PublicLandingPage({
               <button
                 type="button"
                 onClick={openSpecialistsTab}
-                className="inline-flex items-center gap-2 self-start rounded-lg border border-[#1E4D40]/25 bg-white px-4 py-2.5 text-xs font-semibold text-[#1E4D40] transition-colors hover:bg-[#1E4D40] hover:text-white whitespace-nowrap md:self-auto"
+                className="inline-flex items-center gap-2 self-start rounded-lg border border-[#79A994]/40 bg-white px-4 py-2.5 text-xs font-semibold text-[#4B7A67] transition-colors hover:bg-[#95C2AE] hover:text-[#1B3B48] whitespace-nowrap md:self-auto"
               >
                 <span>Ver detalle y filtros del equipo</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -626,7 +626,7 @@ export function PublicLandingPage({
               {SPECIALISTS_DATA.map((specialist) => (
                 <article
                   key={specialist.id}
-                  className="flex flex-col overflow-hidden rounded-xl border border-[#1E4D40]/12 bg-white transition-colors hover:border-[#1E4D40]/30"
+                  className="flex flex-col overflow-hidden rounded-xl border border-[#79A994]/25 bg-white transition-colors hover:border-[#79A994]/50"
                 >
                   <div className="aspect-square w-full overflow-hidden bg-[#F2EFE9]">
                     <ResilientImage
@@ -647,14 +647,14 @@ export function PublicLandingPage({
                       {specialist.bio}
                     </p>
 
-                    <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#1E4D40]/10 pt-4">
+                    <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#79A994]/20 pt-4">
                       <span className="text-[11px] font-medium text-[#1B3B48]/65">
                         {specialist.modality}
                       </span>
                       <button
                         type="button"
                         onClick={() => handleRequestSpecialistOrientation(specialist)}
-                        className="inline-flex items-center gap-1.5 rounded-lg bg-[#F2EFE9] px-3.5 py-2 text-xs font-semibold text-[#1E4D40] transition-colors hover:bg-[#1E4D40] hover:text-white whitespace-nowrap"
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-[#95C2AE]/30 px-3.5 py-2 text-xs font-semibold text-[#1B3B48] transition-colors hover:bg-[#95C2AE] whitespace-nowrap"
                       >
                         <span>Consultar</span>
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -668,7 +668,7 @@ export function PublicLandingPage({
         </section>
 
         {/* 5. Sección Proceso en 4 Pasos */}
-        <section id="proceso" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#1B3B48] py-16 text-[#FAF9F6] lg:py-20">
+        <section id="proceso" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#1B3B48] py-16 text-[#FAF9F6] lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold tracking-wider text-[#D98A6C] uppercase">
@@ -710,11 +710,11 @@ export function PublicLandingPage({
         </section>
 
         {/* 6. Sección Preguntas Frecuentes */}
-        <section id="preguntas" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#FAF9F6] py-16 lg:py-20">
+        <section id="preguntas" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#FAF9F6] py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
               <div className="lg:col-span-4">
-                <p className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+                <p className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                   Preguntas frecuentes
                 </p>
                 <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#1B3B48] text-balance sm:text-3xl">
@@ -727,7 +727,7 @@ export function PublicLandingPage({
                   href={CLINIC_CONTACT.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#1E4D40] underline-offset-4 hover:underline"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#4B7A67] underline-offset-4 hover:underline"
                 >
                   <span>¿Tienes otra consulta? Escríbenos por WhatsApp</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -740,7 +740,7 @@ export function PublicLandingPage({
                   return (
                     <div
                       key={item.id}
-                      className="overflow-hidden rounded-xl border border-[#1E4D40]/12 bg-white"
+                      className="overflow-hidden rounded-xl border border-[#79A994]/25 bg-white"
                     >
                       <button
                         type="button"
@@ -752,14 +752,14 @@ export function PublicLandingPage({
                           {item.question}
                         </span>
                         <ChevronDown
-                          className={`h-5 w-5 shrink-0 text-[#1E4D40] transition-transform duration-200 ${
+                          className={`h-5 w-5 shrink-0 text-[#4B7A67] transition-transform duration-200 ${
                             isOpen ? 'rotate-180' : ''
                           }`}
                           aria-hidden="true"
                         />
                       </button>
                       {isOpen && (
-                        <div className="border-t border-[#1E4D40]/10 px-6 py-4">
+                        <div className="border-t border-[#79A994]/20 px-6 py-4">
                           <p className="text-sm leading-relaxed text-[#1B3B48]/85">{item.answer}</p>
                         </div>
                       )}
@@ -772,12 +772,12 @@ export function PublicLandingPage({
         </section>
 
         {/* 7. Sección Final de Conversión y Contacto */}
-        <section id="contacto" className="scroll-mt-32 border-t border-[#1E4D40]/10 bg-[#F2EFE9]/75 py-16 lg:py-20">
+        <section id="contacto" className="scroll-mt-32 border-t border-[#79A994]/25 bg-[#F2EFE9]/75 py-16 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
               {/* Left Column */}
               <div className="lg:col-span-5">
-                <p className="text-xs font-semibold tracking-wider text-[#1E4D40] uppercase">
+                <p className="text-xs font-semibold tracking-wider text-[#4B7A67] uppercase">
                   Contacto confidencial
                 </p>
                 <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-[#1B3B48] text-balance sm:text-3xl">
@@ -790,7 +790,7 @@ export function PublicLandingPage({
                 <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col">
                   <a
                     href={CLINIC_CONTACT.phoneHref}
-                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#1E4D40] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#163B31] whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#95C2AE] px-5 py-3 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C] whitespace-nowrap"
                   >
                     <Phone className="h-4 w-4" aria-hidden="true" />
                     <span>Llamar ahora ({CLINIC_CONTACT.phoneDisplay})</span>
@@ -799,23 +799,23 @@ export function PublicLandingPage({
                     href={CLINIC_CONTACT.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#15803D] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#166534] whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#3A7D5C] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2F684C] whitespace-nowrap"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     <span>Hablar por WhatsApp ahora</span>
                   </a>
                 </div>
 
-                <div className="mt-7 border-t border-[#1E4D40]/15 pt-6 text-sm text-[#1B3B48]/85">
+                <div className="mt-7 border-t border-[#79A994]/25 pt-6 text-sm text-[#1B3B48]/85">
                   <p className="flex items-start gap-2.5 text-xs text-[#1B3B48]/75">
-                    <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                    <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                     <span>{CLINIC_CONTACT.schedule}</span>
                   </p>
                 </div>
               </div>
 
               {/* Right Column: Lead Conversion Form */}
-              <div className="rounded-2xl border border-[#1E4D40]/12 bg-white p-6 sm:p-8 lg:col-span-7">
+              <div className="rounded-2xl border border-[#79A994]/25 bg-white p-6 sm:p-8 lg:col-span-7">
                 <div className="mb-6">
                   <h3 className="font-display text-xl font-semibold text-[#1B3B48]">
                     Formulario de orientación confidencial
@@ -828,10 +828,10 @@ export function PublicLandingPage({
                 {submittedRecordName && (
                   <div
                     role="status"
-                    className="mb-6 rounded-xl border border-[#15803D]/25 bg-[#15803D]/8 p-4"
+                    className="mb-6 rounded-xl border border-[#79A994]/40 bg-[#95C2AE]/20 p-4"
                   >
                     <div className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#15803D]" aria-hidden="true" />
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#3A7D5C]" aria-hidden="true" />
                       <div className="flex-1">
                         <p className="font-display text-sm font-semibold text-[#1B3B48]">
                           Solicitud recibida con éxito, {submittedRecordName}
@@ -843,7 +843,7 @@ export function PublicLandingPage({
                           <button
                             type="button"
                             onClick={onOpenCrm}
-                            className="text-xs font-semibold text-[#1E4D40] underline underline-offset-4 hover:text-[#163B31]"
+                            className="text-xs font-semibold text-[#4B7A67] underline underline-offset-4 hover:text-[#3A6453]"
                           >
                             Ver ingreso en Gestión de Postulantes →
                           </button>
@@ -882,7 +882,7 @@ export function PublicLandingPage({
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="Ej. Carolina Mendoza Soto"
-                        className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+                        className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#4B7A67] focus:bg-white focus:outline-none"
                       />
                     </div>
 
@@ -897,7 +897,7 @@ export function PublicLandingPage({
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+56 9 8765 4321"
-                        className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+                        className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#4B7A67] focus:bg-white focus:outline-none"
                       />
                     </div>
                   </div>
@@ -911,7 +911,7 @@ export function PublicLandingPage({
                         id="lead-target"
                         value={inquiryFor}
                         onChange={(e) => setInquiryFor(e.target.value as InquiryRelationship)}
-                        className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+                        className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] focus:border-[#4B7A67] focus:bg-white focus:outline-none"
                       >
                         <option value="Por un familiar">Por un familiar</option>
                         <option value="Por mí mismo/a">Por mí mismo/a</option>
@@ -930,7 +930,7 @@ export function PublicLandingPage({
                         value={regionComuna}
                         onChange={(e) => setRegionComuna(e.target.value)}
                         placeholder="Ej. Providencia, Región Metropolitana"
-                        className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+                        className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#4B7A67] focus:bg-white focus:outline-none"
                       />
                     </div>
                   </div>
@@ -945,25 +945,25 @@ export function PublicLandingPage({
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Cuéntanos brevemente en qué podemos orientarte o qué horario prefieres para conversar..."
-                      className="mt-1.5 w-full rounded-lg border border-[#1E4D40]/20 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#1E4D40] focus:bg-white focus:outline-none"
+                      className="mt-1.5 w-full rounded-lg border border-[#79A994]/35 bg-[#FAF9F6] px-3.5 py-2.5 text-sm text-[#1B3B48] placeholder:text-[#1B3B48]/40 focus:border-[#4B7A67] focus:bg-white focus:outline-none"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full rounded-lg bg-[#1E4D40] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#163B31]"
+                    className="w-full rounded-lg bg-[#95C2AE] px-6 py-3.5 text-sm font-semibold text-[#1B3B48] transition-colors hover:bg-[#82B29C]"
                   >
                     Solicitar orientación confidencial
                   </button>
 
                   <p className="flex flex-wrap items-center justify-center gap-1.5 text-center text-[11px] text-[#1B3B48]/65">
-                    <Lock className="h-3.5 w-3.5 shrink-0 text-[#1E4D40]" aria-hidden="true" />
+                    <Lock className="h-3.5 w-3.5 shrink-0 text-[#4B7A67]" aria-hidden="true" />
                     <span>
                       Tus antecedentes son tratados bajo estricta confidencialidad. Revisa nuestra{' '}
                       <button
                         type="button"
                         onClick={() => setLegalModalTab('privacidad')}
-                        className="font-medium text-[#1E4D40] underline underline-offset-2 hover:text-[#163B31]"
+                        className="font-medium text-[#4B7A67] underline underline-offset-2 hover:text-[#3A6453]"
                       >
                         Política de privacidad
                       </button>
@@ -979,7 +979,7 @@ export function PublicLandingPage({
       )}
 
       {/* 8. Footer Corporativo */}
-      <footer className="border-t border-[#1E4D40]/15 bg-[#1B3B48] text-[#FAF9F6]">
+      <footer className="border-t border-[#79A994]/25 bg-[#1B3B48] text-[#FAF9F6]">
         <div className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-12">
             <div className="md:col-span-5">
@@ -1130,7 +1130,7 @@ export function PublicLandingPage({
         target="_blank"
         rel="noopener noreferrer"
         aria-label="¿Necesitas orientación? Escríbenos por WhatsApp"
-        className="fixed right-4 bottom-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#15803D] px-4 py-3 text-xs font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] hover:bg-[#166534] sm:right-6 sm:bottom-6 sm:px-5 sm:text-sm"
+        className="fixed right-4 bottom-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#3A7D5C] px-4 py-3 text-xs font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] hover:bg-[#2F684C] sm:right-6 sm:bottom-6 sm:px-5 sm:text-sm"
       >
         <MessageCircle className="h-4 w-4 shrink-0 sm:h-5 sm:w-5" aria-hidden="true" />
         <span className="hidden sm:inline whitespace-nowrap">¿Necesitas orientación? Escríbenos</span>
