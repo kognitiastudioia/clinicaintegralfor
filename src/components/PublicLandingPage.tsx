@@ -423,6 +423,7 @@ export function PublicLandingPage({
                 src="./src/assets/images/logo.png"
                 alt="Logo Clínica Integral Fortaleza"
                 fallbackTitle="Clínica Integral Fortaleza"
+                priority
                 className="h-[339.988px] w-[364.988px] object-contain mix-blend-multiply"
               />
             </div>
