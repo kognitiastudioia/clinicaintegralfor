@@ -1,4 +1,7 @@
 import { Applicant, FacilityPhoto, FaqItem, KanbanStage, ProcessStep, Sede, Specialist } from '../types';
+import willyPortrait from '../assets/images/willy_3eea4c33.jpeg';
+import jonaPortrait from '../assets/images/jona_07e0aaa1.jpeg';
+import kimPortrait from '../assets/images/kim_acf1fe1a.jpeg';
 
 export const CLINIC_CONTACT = {
   brandName: 'Clínica Integral Fortaleza',
@@ -451,7 +454,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Medicina y Psiquiatría',
     experienceYears: 16,
     modality: 'Presencial y teleorientación',
-    imageUrl: './assets/aistudio/willy_3eea4c33.jpeg',
+    imageUrl: willyPortrait,
     imageAlt: 'Retrato de William Aranda, Encargado y Supervisor Institucional de Clínica Integral Fortaleza',
     bio: 'Lidera la coordinación operativa y el acompañamiento diario en Clínica Integral Fortaleza. Su labor se centra en supervisar el cumplimiento de los programas terapéuticos, garantizar un entorno seguro y humano para cada residente, y brindar orientación cercana tanto a los participantes como a sus familias durante todo su proceso de bienestar y desarrollo personal.',
     focusAreas: [
@@ -467,7 +470,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Psicología y Familia',
     experienceYears: 11,
     modality: 'Presencial y teleorientación',
-    imageUrl: './assets/aistudio/jona_07e0aaa1.jpeg',
+    imageUrl: jonaPortrait,
     imageAlt: 'Retrato de Jonathan Hermosilla, Terapeuta Clínico de Clínica Integral Fortaleza',
     bio: 'Forma parte del equipo terapéutico de Clínica Integral Fortaleza, acompañando de manera cercana los procesos individuales y grupales de cada residente. Su trabajo se enfoca en el fortalecimiento de hábitos saludables, la gestión emocional y la entrega de herramientas prácticas para el desarrollo personal y el equilibrio integral.',
     focusAreas: [
@@ -483,7 +486,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Psicología y Familia',
     experienceYears: 13,
     modality: 'Presencial y teleorientación',
-    imageUrl: './assets/aistudio/kim_acf1fe1a.jpeg',
+    imageUrl: kimPortrait,
     imageAlt: 'Retrato de Kimberly Silva, Psicóloga Clínica de Clínica Integral Fortaleza',
     bio: 'Brinda atención psicológica y acompañamiento clínico en Clínica Integral Fortaleza. Su labor se orienta a la evaluación emocional, el trabajo terapéutico individual y grupal, y el fortalecimiento de estrategias de regulación emocional y bienestar integral para cada persona y su entorno familiar.',
     focusAreas: [
