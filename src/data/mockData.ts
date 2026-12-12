@@ -1,7 +1,7 @@
 import { Applicant, FacilityPhoto, FaqItem, KanbanStage, ProcessStep, Sede, Specialist } from '../types';
 import willyPortrait from '../assets/images/willy_3eea4c33.jpeg';
 import jonaPortrait from '../assets/images/jona_07e0aaa1.jpeg';
-import kimPortrait from '../assets/images/kim_acf1fe1a.jpeg';
+import kimPortrait from '../assets/images/kimberly_nueva_posicion_1797089564464.jpg';
 
 export const CLINIC_CONTACT = {
   brandName: 'Clínica Integral Fortaleza',
