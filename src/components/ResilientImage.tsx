@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import { Trees } from 'lucide-react';
 
@@ -38,9 +40,11 @@ export function ResilientImage({
     );
   }
 
-  const resolvedSrc = src.startsWith('./')
-    ? `${import.meta.env.BASE_URL}${src.slice(2)}`
-    : src;
+  const resolvedSrc = src.startsWith('./src/assets/')
+    ? `/${src.slice(6)}`
+    : src.startsWith('./')
+      ? `/${src.slice(2)}`
+      : src;
 
   return (
     <img

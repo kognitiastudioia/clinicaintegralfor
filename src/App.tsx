@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { CrmDashboard } from './components/CrmDashboard';
 import { PublicLandingPage } from './components/PublicLandingPage';

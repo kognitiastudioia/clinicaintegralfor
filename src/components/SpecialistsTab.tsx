@@ -1,3 +1,5 @@
+'use client';
+
 import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, MessageCircle } from 'lucide-react';
 import { CLINIC_CONTACT, SPECIALISTS_DATA } from '../data/mockData';

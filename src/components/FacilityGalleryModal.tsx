@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, LayoutGrid, Maximize2, X } from 'lucide-react';
 import { FacilityPhoto } from '../types';

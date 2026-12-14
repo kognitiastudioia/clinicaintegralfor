@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { Check, MapPin, Trees, X } from 'lucide-react';
 import { Sede } from '../types';

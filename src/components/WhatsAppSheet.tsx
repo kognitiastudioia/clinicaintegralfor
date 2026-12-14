@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { MessageCircle, Phone, ShieldCheck, X } from 'lucide-react';
 import { CLINIC_CONTACT } from '../data/mockData';

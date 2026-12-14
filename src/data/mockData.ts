@@ -1,7 +1,4 @@
 import { Applicant, FacilityPhoto, FaqItem, KanbanStage, ProcessStep, Sede, Specialist } from '../types';
-import willyPortrait from '../assets/images/willy_3eea4c33.jpeg';
-import jonaPortrait from '../assets/images/jony_2_b9063835.jpeg';
-import kimPortrait from '../assets/images/kimberly_nueva_posicion_1797089564464.jpg';
 
 export const CLINIC_CONTACT = {
   brandName: 'Clínica Integral Fortaleza',
@@ -18,7 +15,7 @@ export const CLINIC_CONTACT = {
 };
 
 export const HERO_IMAGE = {
-  url: './src/assets/images/hero_fortaleza_sanctuary_1796922326425.jpg',
+  url: '/assets/images/hero_fortaleza_sanctuary_1796922326425.jpg',
   alt: 'Espacio residencial de Clínica Integral Fortaleza rodeado de jardines, árboles nativos y terraza luminosa',
 };
 
@@ -29,7 +26,7 @@ export const SEDES_DATA: Sede[] = [
     regionCategory: 'Región Metropolitana',
     locationLabel: 'Región Metropolitana · San José de Maipo',
     commune: 'San José de Maipo',
-    imageUrl: './src/assets/images/clinica_fachada_jardin_1796923668219.jpg',
+    imageUrl: '/assets/images/clinica_fachada_jardin_1796923668219.jpg',
     imageAlt: 'Fachada y jardines de Clínica Integral Fortaleza en Sede La Obra con acceso en piedra y vista precordillerana',
     shortDescription:
       'Entorno precordillerano con amplios jardines nativos, aire puro y espacios diseñados para el descanso sereno y la escucha profesional.',
@@ -64,7 +61,7 @@ export const SEDES_DATA: Sede[] = [
     regionCategory: 'Región Metropolitana',
     locationLabel: 'Región Metropolitana · Buin',
     commune: 'Buin',
-    imageUrl: './src/assets/images/clinica_patio_jardin_1796923668880.jpg',
+    imageUrl: '/assets/images/clinica_patio_jardin_1796923668880.jpg',
     imageAlt: 'Patio interior ajardinado de Clínica Integral Fortaleza en Sede Los Guindos con pérgola sombreada y senderos verdes',
     shortDescription:
       'Casa residencial de un piso rodeada de árboles frutales, corredores sombreados y ambientes cálidos que invitan a la tranquilidad.',
@@ -99,7 +96,7 @@ export const SEDES_DATA: Sede[] = [
     regionCategory: 'Región Metropolitana',
     locationLabel: 'Región Metropolitana · Paine',
     commune: 'Paine',
-    imageUrl: './src/assets/images/clinica_espacio_terapia_1796923668960.jpg',
+    imageUrl: '/assets/images/clinica_espacio_terapia_1796923668960.jpg',
     imageAlt: 'Salón luminoso de acompañamiento y convivencia cotidiana en Sede Paine con salida directa al jardín',
     shortDescription:
       'Parcela rural rodeada de praderas abiertas y pérgolas con sombra natural, pensada para procesos de bienestar con ritmo pausado.',
@@ -134,7 +131,7 @@ export const SEDES_DATA: Sede[] = [
     regionCategory: 'Región Metropolitana',
     locationLabel: 'Región Metropolitana · El Monte',
     commune: 'El Monte',
-    imageUrl: './src/assets/images/clinica_sala_orientacion_1796923667395.jpg',
+    imageUrl: '/assets/images/clinica_sala_orientacion_1796923667395.jpg',
     imageAlt: 'Sala privada de orientación confidencial y evaluación inicial de Clínica Integral Fortaleza en Sede El Monte',
     shortDescription:
       'Residencia contemporánea con amplios ventanales hacia jardines botánicos, pérgola exterior y espacios serenos de convivencia.',
@@ -169,7 +166,7 @@ export const SEDES_DATA: Sede[] = [
     regionCategory: 'Otras Regiones',
     locationLabel: 'Otras Regiones · Limache, Valparaíso',
     commune: 'Limache',
-    imageUrl: './src/assets/images/clinica_habitacion_serena_1796923668977.jpg',
+    imageUrl: '/assets/images/clinica_habitacion_serena_1796923668977.jpg',
     imageAlt: 'Habitación residencial luminosa de Clínica Integral Fortaleza en Sede Limache con ventanal hacia áreas verdes',
     shortDescription:
       'Alternativa residencial en la Región de Valparaíso con clima templado, terrazas en madera y vista abierta a colinas verdes.',
@@ -454,7 +451,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Medicina y Psiquiatría',
     experienceYears: 16,
     modality: 'Presencial y teleorientación',
-    imageUrl: willyPortrait,
+    imageUrl: '/assets/images/willy_3eea4c33.jpeg',
     imageAlt: 'Retrato de William Aranda, Encargado y Supervisor Institucional de Clínica Integral Fortaleza',
     bio: 'Lidera la coordinación operativa y el acompañamiento diario en Clínica Integral Fortaleza. Su labor se centra en supervisar el cumplimiento de los programas terapéuticos, garantizar un entorno seguro y humano para cada residente, y brindar orientación cercana tanto a los participantes como a sus familias durante todo su proceso de bienestar y desarrollo personal.',
     focusAreas: [
@@ -470,7 +467,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Psicología y Familia',
     experienceYears: 11,
     modality: 'Presencial y teleorientación',
-    imageUrl: jonaPortrait,
+    imageUrl: '/assets/images/jony_2_b9063835.jpeg',
     imageAlt: 'Retrato de Jonathan Hermosilla, Terapeuta Clínico de Clínica Integral Fortaleza',
     bio: 'Forma parte del equipo terapéutico de Clínica Integral Fortaleza, acompañando de manera cercana los procesos individuales y grupales de cada residente. Su trabajo se enfoca en el fortalecimiento de hábitos saludables, la gestión emocional y la entrega de herramientas prácticas para el desarrollo personal y el equilibrio integral.',
     focusAreas: [
@@ -486,7 +483,7 @@ export const SPECIALISTS_DATA: Specialist[] = [
     category: 'Psicología y Familia',
     experienceYears: 13,
     modality: 'Presencial y teleorientación',
-    imageUrl: kimPortrait,
+    imageUrl: '/assets/images/kimberly_nueva_posicion_1797089564464.jpg',
     imageAlt: 'Retrato de Kimberly Silva, Psicóloga Clínica de Clínica Integral Fortaleza',
     bio: 'Brinda atención psicológica y acompañamiento clínico en Clínica Integral Fortaleza. Su labor se orienta a la evaluación emocional, el trabajo terapéutico individual y grupal, y el fortalecimiento de estrategias de regulación emocional y bienestar integral para cada persona y su entorno familiar.',
     focusAreas: [
@@ -502,7 +499,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-portada-residencia',
     title: 'Casa principal, jardines y piscina al aire libre',
     category: 'Portada · Entorno residencial',
-    imageUrl: './assets/aistudio/foto-3_71eeb97e.jpeg',
+    imageUrl: '/assets/aistudio/foto-3_71eeb97e.jpeg',
     imageAlt: 'Vista frontal de la casa principal de Clínica Integral Fortaleza rodeada de palmeras, áreas verdes y piscina exterior',
     description:
       'Nuestra casa principal rodeada de áreas verdes, palmeras y piscina exterior. Un entorno amplio, luminoso y reservado que invita al descanso sereno y al acompañamiento integral lejos del ritmo urbano.',
@@ -511,7 +508,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-panoramica-parque',
     title: 'Vista panorámica del parque y áreas verdes',
     category: 'Áreas verdes',
-    imageUrl: './assets/aistudio/foto-2_a53bdf21.jpeg',
+    imageUrl: '/assets/aistudio/foto-2_a53bdf21.jpeg',
     imageAlt: 'Vista panorámica de las instalaciones de Clínica Integral Fortaleza con piscina, prados verdes y arboleda',
     description:
       'Extensos prados naturales, árboles maduros y espacios abiertos para caminatas matutinas y momentos de tranquilidad al aire libre.',
@@ -520,7 +517,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-acceso-jardin',
     title: 'Fachada acogedora y jardín delantero',
     category: 'Entorno residencial',
-    imageUrl: './assets/aistudio/foto-5_bd07a6f9.jpeg',
+    imageUrl: '/assets/aistudio/foto-5_bd07a6f9.jpeg',
     imageAlt: 'Fachada en ladrillo y madera de Clínica Integral Fortaleza con bancas y jardines',
     description:
       'Arquitectura cálida en madera y ladrillo frente a jardines cuidados y bancas exteriores pensadas para conversaciones pausadas.',
@@ -529,7 +526,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-piscina-descanso',
     title: 'Zona de descanso junto a la piscina',
     category: 'Áreas verdes',
-    imageUrl: './assets/aistudio/foto-1_c3f768cb.jpeg',
+    imageUrl: '/assets/aistudio/foto-1_c3f768cb.jpeg',
     imageAlt: 'Sector exterior de estar junto a la piscina y arboleda en Clínica Integral Fortaleza',
     description:
       'Área exterior soleada junto a la piscina y la arboleda, ideal para pausas guiadas, lectura y descanso cotidiano.',
@@ -538,7 +535,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-tinaja-relajacion',
     title: 'Tinaja de madera y rincón de relajación',
     category: 'Bienestar y cuidado',
-    imageUrl: './assets/aistudio/foto-4_5ae2424d.jpeg',
+    imageUrl: '/assets/aistudio/foto-4_5ae2424d.jpeg',
     imageAlt: 'Tinaja de madera al aire libre rodeada de vegetación en Clínica Integral Fortaleza',
     description:
       'Espacio exterior equipado con tinaja de madera rodeada de vegetación para momentos de calma física y relajación.',
@@ -547,7 +544,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-porche-terraza',
     title: 'Porche techado y terraza de estar',
     category: 'Zonas de descanso',
-    imageUrl: './assets/aistudio/foto-6_d8ebbc4e.jpeg',
+    imageUrl: '/assets/aistudio/foto-6_d8ebbc4e.jpeg',
     imageAlt: 'Porche techado con farol cálido y asientos exteriores en Clínica Integral Fortaleza',
     description:
       'Terraza cubierta con iluminación cálida y asientos cómodos para disfrutar el entorno verde durante todo el año.',
@@ -556,7 +553,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-arquitectura-palmeras',
     title: 'Ventanales luminosos entre palmeras',
     category: 'Entorno residencial',
-    imageUrl: './assets/aistudio/foto-7_d77652e4.jpeg',
+    imageUrl: '/assets/aistudio/foto-7_d77652e4.jpeg',
     imageAlt: 'Detalle exterior de dos pisos con ventanales amplios entre hojas de palmera en Clínica Integral Fortaleza',
     description:
       'Ventanales amplios y detalles constructivos cálidos que integran la luz natural y el paisaje en cada ambiente interior.',
@@ -565,7 +562,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-salon-jardin',
     title: 'Salón interior con salida directa al jardín',
     category: 'Convivencia cotidiana',
-    imageUrl: './assets/aistudio/foto-9_6a208e65.jpeg',
+    imageUrl: '/assets/aistudio/foto-9_6a208e65.jpeg',
     imageAlt: 'Salón interior revestido en madera con gran ventanal hacia el jardín en Clínica Integral Fortaleza',
     description:
       'Ambiente interior revestido en madera con acceso directo al jardín, conectando la calidez del hogar con la naturaleza exterior.',
@@ -574,7 +571,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-corredor-madera',
     title: 'Corredor interior en madera y luz natural',
     category: 'Convivencia cotidiana',
-    imageUrl: './assets/aistudio/foto-10_ff54c1c9.jpeg',
+    imageUrl: '/assets/aistudio/foto-10_ff54c1c9.jpeg',
     imageAlt: 'Corredor interior con cielo abovedado en madera natural y salida a terraza',
     description:
       'Pasillo principal con vigas y revestimiento en madera natural que comunica las áreas comunes y espacios de descanso.',
@@ -583,7 +580,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-sector-posterior',
     title: 'Sector posterior, anexos y estacionamiento',
     category: 'Entorno residencial',
-    imageUrl: './assets/aistudio/foto-11_31ef0217.jpeg',
+    imageUrl: '/assets/aistudio/foto-11_31ef0217.jpeg',
     imageAlt: 'Vista posterior de la residencia y áreas de estacionamiento privado sobre prado verde',
     description:
       'Acceso privado con estacionamiento cómodo y edificaciones anexas rodeadas de praderas para visitas y traslados discretos.',
@@ -592,7 +589,7 @@ export const FACILITY_GALLERY: FacilityPhoto[] = [
     id: 'gal-praderas-arboleda',
     title: 'Praderas y arboleda del recinto',
     category: 'Áreas verdes',
-    imageUrl: './assets/aistudio/foto-8_d6972a4d.jpeg',
+    imageUrl: '/assets/aistudio/foto-8_d6972a4d.jpeg',
     imageAlt: 'Entorno natural de árboles altos y praderas abiertas en Clínica Integral Fortaleza',
     description:
       'Extenso paisaje de árboles altos y praderas abiertas que aseguran privacidad, silencio y aire puro durante cada jornada.',

@@ -1,3 +1,5 @@
+'use client';
+
 import { FormEvent, useEffect, useState } from 'react';
 import {
   ArrowRight,
@@ -202,7 +204,7 @@ export function PublicLandingPage({
             className="flex items-center gap-2.5 font-display text-base font-semibold tracking-tight text-[#1B3B48] whitespace-nowrap shrink-0 sm:text-lg"
           >
             <img
-              src={`${import.meta.env.BASE_URL}src/assets/images/logo.png`}
+              src="/assets/images/logo.png"
               alt="Logo Clínica Integral Fortaleza"
               className="h-9 w-9 shrink-0 object-contain mix-blend-multiply"
             />
@@ -432,7 +434,7 @@ export function PublicLandingPage({
 
             <div className="flex justify-center md:col-span-5 md:justify-end md:pt-4 lg:col-span-4">
               <ResilientImage
-                src="./src/assets/images/logo.png"
+                src="/assets/images/logo.png"
                 alt="Logo Clínica Integral Fortaleza"
                 fallbackTitle="Clínica Integral Fortaleza"
                 priority

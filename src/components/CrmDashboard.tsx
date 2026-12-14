@@ -1,3 +1,5 @@
+'use client';
+
 import { DragEvent, FormEvent, useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,

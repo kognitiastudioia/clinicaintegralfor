@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect } from 'react';
 import { FileText, ShieldCheck, X } from 'lucide-react';
 import { CLINIC_CONTACT } from '../data/mockData';
