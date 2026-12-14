@@ -416,6 +416,18 @@ export function PublicLandingPage({
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>
+
+              <p className="mt-5 flex max-w-xl items-start gap-3.5 rounded-xl border border-[#79A994]/50 border-l-4 border-l-[#D98A6C] bg-gradient-to-r from-[#95C2AE]/40 via-[#95C2AE]/25 to-white px-4 py-3.5 text-[15px] leading-snug text-[#1B3B48] shadow-sm sm:items-center">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#3A7D5C] text-white">
+                  <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
+                </span>
+                <span>
+                  <span className="mr-2 inline-block rounded bg-[#3A7D5C] px-2 py-0.5 align-middle text-[11px] font-bold tracking-wide text-white uppercase">
+                    Sin costo
+                  </span>
+                  La <strong className="font-bold text-[#1B3B48] underline decoration-[#D98A6C] decoration-2 underline-offset-4">primera evaluación con nuestro terapeuta es gratuita</strong> y totalmente confidencial.
+                </span>
+              </p>
             </div>
 
             <div className="flex justify-center md:col-span-5 md:justify-end md:pt-4 lg:col-span-4">
@@ -424,7 +436,7 @@ export function PublicLandingPage({
                 alt="Logo Clínica Integral Fortaleza"
                 fallbackTitle="Clínica Integral Fortaleza"
                 priority
-                className="h-[339.988px] w-[364.988px] object-contain mix-blend-multiply"
+                className="h-[421.98px] w-[376.344px] object-contain mix-blend-multiply"
               />
             </div>
           </div>
